@@ -1,4 +1,4 @@
-# FINANCIAL APPLICATION PROGRAM WITH PYTHON
+# FINANCIAL APPLICATION PROGRAM WITH PYTHON (fin_app)
 This Python program simulates a mobile banking application, allowing users to create accounts with different banks, perform various transactions, and manage their accounts. It guides users through account creation, login, and transaction processes, ensuring input validation and providing a seamless user experience.
 
 ## Introduction:
